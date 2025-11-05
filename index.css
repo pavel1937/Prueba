@@ -1,0 +1,33 @@
+
+.movimientos{
+    display: flex;
+    flex-direction: column;
+    border: 2px solid;
+    width: 100%;
+    height: 500px;
+}
+
+.arriba, .abajo, .lados{
+    border: 2px solid;
+    width: 20%;
+    height: 40px;
+    position: relative;
+    top: 67%;
+}
+
+.arriba, .abajo{
+    display: flex;
+    justify-content: center;
+    padding: 12px 0 0 0;
+}
+
+.lados{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    padding: 12px 0 0 0;
+}
+
+button{
+    padding: 8px;
+}
